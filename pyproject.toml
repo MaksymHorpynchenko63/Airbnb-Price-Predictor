@@ -1,0 +1,11 @@
+[project]
+name = "airbnb-price-predictor"
+version = "0.1.0"
+description = "Airbnb Price Intelligence - a system that evaluates fair rental prices, compares them to the real price, and helps you find potentially overpriced and underpriced listings."
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "jupyter>=1.1.1",
+    "matplotlib>=3.11.2",
+    "pandas>=3.1.1",
+]
